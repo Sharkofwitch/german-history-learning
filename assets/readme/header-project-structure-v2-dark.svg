@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="118" viewBox="0 0 1200 118" role="img" aria-label="04 Project structure"><style>
+.rise{opacity:1;animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+.rule{transform-origin:left center;transform-box:fill-box;animation:draw 1.4s .35s cubic-bezier(.2,.7,.2,1) both}
+@keyframes draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.rot{animation:rot 9s linear infinite}
+@keyframes rot{0%{opacity:0;transform:translateY(9px)}4%{opacity:1;transform:translateY(0)}30%{opacity:1;transform:translateY(0)}36%{opacity:0;transform:translateY(-9px)}100%{opacity:0;transform:translateY(-9px)}}
+.sheen{animation:sheen 7s ease-in-out infinite}
+@keyframes sheen{0%,55%{transform:translateX(-420px) skewX(-18deg)}85%,100%{transform:translateX(1500px) skewX(-18deg)}}
+.pulse{transform-origin:center;transform-box:fill-box;animation:pulse 3.2s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:.9}50%{transform:scale(1.55);opacity:.35}}
+.fall{animation:fall linear infinite}
+@keyframes fall{0%{transform:translateY(-120px);opacity:0}12%{opacity:1}88%{opacity:1}100%{transform:translateY(215px);opacity:0}}
+.sunrise{animation:sunrise 9s ease-in-out infinite alternate}
+@keyframes sunrise{from{transform:translateY(16px)}to{transform:translateY(-6px)}}
+.rays{transform-origin:center;transform-box:fill-box;animation:rays 26s linear infinite}
+@keyframes rays{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.arrow{animation:arrow 2.6s ease-in-out infinite}
+@keyframes arrow{0%,100%{transform:translateX(0)}50%{transform:translateX(9px)}}
+.fadein{animation:fadein 1.2s .2s ease both}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+</style><rect width="1200" height="118" fill="#0e0f12"/><text x="1090" y="104" text-anchor="middle" fill="#d3ac63" opacity="0.10" style="font-family:Georgia,'Times New Roman',serif;font-size:118px;font-style:italic">04</text><text x="72" y="52" text-anchor="start" fill="#d3ac63" opacity="1" class="" style="font-family:'SF Mono',Menlo,Consolas,monospace;font-size:17px;letter-spacing:3px">04</text><circle cx="118" cy="46" r="4" fill="#d3ac63"/><text x="140" y="66" fill="#ece6d8" style="font-family:Georgia,'Times New Roman',serif;font-size:46px"><tspan class="rise" style="animation-delay:0.10s">P</tspan><tspan class="rise" style="animation-delay:0.14s">r</tspan><tspan class="rise" style="animation-delay:0.17s">o</tspan><tspan class="rise" style="animation-delay:0.21s">j</tspan><tspan class="rise" style="animation-delay:0.24s">e</tspan><tspan class="rise" style="animation-delay:0.28s">c</tspan><tspan class="rise" style="animation-delay:0.31s">t</tspan><tspan class="rise" style="animation-delay:0.35s">&#160;</tspan><tspan class="rise" style="animation-delay:0.38s">s</tspan><tspan class="rise" style="animation-delay:0.42s">t</tspan><tspan class="rise" style="animation-delay:0.45s">r</tspan><tspan class="rise" style="animation-delay:0.48s">u</tspan><tspan class="rise" style="animation-delay:0.52s">c</tspan><tspan class="rise" style="animation-delay:0.56s">t</tspan><tspan class="rise" style="animation-delay:0.59s">u</tspan><tspan class="rise" style="animation-delay:0.62s">r</tspan><tspan class="rise" style="animation-delay:0.66s">e</tspan></text><rect class="rule" x="74" y="92" width="1052" height="2" fill="#2b2e36"/><rect class="rule" x="74" y="92" width="170" height="2.5" fill="#d3ac63"/><line x1="930" y1="59" x2="1150" y2="59" stroke="#2b2e36" stroke-width="2"/><circle cx="950" cy="59" r="9" fill="none" stroke="#d3ac63" class="pulse" style="animation-delay:0.0s"/><circle cx="950" cy="59" r="4" fill="#d3ac63"/><circle cx="1010" cy="59" r="9" fill="none" stroke="#d3ac63" class="pulse" style="animation-delay:0.5s"/><circle cx="1010" cy="59" r="4" fill="#d3ac63"/><circle cx="1070" cy="59" r="9" fill="none" stroke="#d3ac63" class="pulse" style="animation-delay:1.0s"/><circle cx="1070" cy="59" r="4" fill="#d3ac63"/><circle cx="1130" cy="59" r="9" fill="none" stroke="#d3ac63" class="pulse" style="animation-delay:1.5s"/><circle cx="1130" cy="59" r="4" fill="#d3ac63"/></svg>
